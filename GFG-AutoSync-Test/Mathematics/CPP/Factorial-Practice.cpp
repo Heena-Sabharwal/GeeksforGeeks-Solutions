@@ -1,12 +1,10 @@
 class Solution {
   public:
     int factorial(int n) {
-        int ans = 1;
-
-        for (int i = 1; i <= n; i++) {
-            ans *= i;
-        }
-
-        return ans;
+        // code here
+        if(n==0)
+            return 1;
+        return n*factorial(n-1);
+        
     }
 };
